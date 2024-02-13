@@ -18,27 +18,29 @@ Users —> Create, Update, View, Delete
 
 ### User Class:
 
-Phone No: String; (Primary key)
-Name: String;
-Address: String;
-Country: String;
-Country Code: Number(4)
-CreatedAt: Date;
-CreatedBy: String;
-UpdatedAt: Date;
-UpdatedBy: String;
+* id: String (Primary key)
+* Phone No: String;
+* Name: String;
+* Address: String;
+* Country: String;
+* Country Code: Number(4)
+* CreatedAt: Date;
+* CreatedBy: String;
+* UpdatedAt: Date;
+* UpdatedBy: String;
 
 
 ### Report Class:
 
-id: string;
-phoneNo: String;
-reason: String;
-CreatedAt: Date;
-CreatedBy: String;
+* id: string;
+* phoneNo: String;
+* reason: String;
+* CreatedAt: Date;
+* CreatedBy: String;
 
 ### Spam Class:
 
-Phone No: string;
-CreatedAt: Date;
-CreatedBy: String;
+* id: string;
+* Phone No: string;
+* CreatedAt: Date;
+* CreatedBy: String;
